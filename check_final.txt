@@ -1,0 +1,9 @@
+PASS 1. README 문제 문장과 빈칸
+PASS 2. 정제 데이터 100행 이상
+PASS 3. 모든 Python 파일 문법
+PASS 4. 실행 로그가 코드·데이터보다 최신
+PASS 5. 오분류 사례 파일
+PASS 6. 코드·문서에 평문 비밀키 없음
+PASS 7. 정제 데이터 개인정보 형태 없음
+PASS 8. AI_LOG 빈칸 없음
+FAIL 0개

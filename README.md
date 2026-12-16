@@ -91,5 +91,5 @@ _근거: `results/train_log.txt`_
 - **편향·정확도 오해:** 정제 자료의 대여수준은 적음 403건, 많음 184건으로 불균형하다. 다수 클래스 기준선만으로도 테스트 정확도 0.687이므로, 정확도와 점수를 실제 수요의 보장으로 해석하지 않고 혼동행렬과 오분류를 함께 확인했다. 이 가상 데이터만으로 실제 지역·요일별 공정성은 검증할 수 없다.
 
 ## 배포 상태
-
-앱과 모델 파일은 로컬에서 준비했다. GitHub 저장소와 Streamlit Community Cloud 배포 주소는 계정 인증이 필요하므로 아직 만들지 않았다.
+깃허브 : https://github.com/Jeongyoon-Chae/final_202473019
+streamlit : https://final202473019-8tgy9aseqwj8gdhfsnie3x.streamlit.app

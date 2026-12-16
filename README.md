@@ -33,7 +33,7 @@ streamlit run app.py
 python check.py check_final.txt
 ```
 
-실행 전에 과제 데이터의 B 그룹 원본을 `raw/따릉이_B.csv`에 둔다. 앱은 `results/model.joblib`만 읽으며 원본 CSV를 읽지 않는다. Streamlit Community Cloud 배포는 아직 하지 않았다.
+실행 전에 과제 데이터의 B 그룹 원본을 `raw/따릉이_B.csv`에 둔다. 앱은 `results/model.joblib`만 읽으며 원본 CSV를 읽지 않는다.
 
 `app.png`는 로컬 앱에서 거치대 수를 학습 범위 밖인 60으로 입력해 경고와 한계 안내를 함께 캡처한 화면이다.
 
